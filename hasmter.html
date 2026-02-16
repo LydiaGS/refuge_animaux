@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refuge - Hamsters</title>
+    <link rel="stylesheet" href="./asset/css/style.css">
+    <link rel="stylesheet" href="./asset/css/ficheinfos.css">
+</head>
+
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h1 class="logo">Template de refuge pour animaux</h1>
+  <button class="burger" id="burger">☰</button>
+  
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+      <!-- Sous-menu Fiche Infos -->
+            <li class="dropdown">
+                <a href="#">Adoption ▼</a>
+                <ul class="dropdown-menu">
+                    <li><a href="./chiens.html">Chiens</a></li>
+                    <li><a href="./chat.html">Chats</a></li>
+                    <li><a href="./hasmter.html">Hamsters</a></li>
+                </ul>
+            </li>
+   
+    <li><a href="contact.html">Contact</a></li>
+    <li><button class="don-btn">Faire un don</button></li>
+  </ul>
+</nav>
+
+    <!-- INFORMATIONS HAMSTERS -->
+    <section class="cards">
+        <h2 id="Hamsters">Les Hamsters</h2>
+        <div class="infos_animaux">
+            <div class="image">
+                <img src="./asset/image/Hamsters.png" alt="Hamster">
+            </div>
+            <div class="description">
+                <strong class="titre">Infos générales :</strong>
+                <p>
+                    Le hamster est un animal <strong>solitaire</strong> et principalement <strong>nocturne</strong>.
+                    Il est important de le garder seul, car il n’apprécie pas la compagnie d’autres hamsters.
+                </p>
+                <p>
+                    Son habitat doit comporter une <strong>litière d’au moins 30 cm</strong> pour lui permettre de creuser ses galeries,
+                    une <strong>grande roue de 30 cm</strong> pour se dépenser, un <strong>bol ou biberon d’eau</strong>, ainsi qu’une
+                    <strong>alimentation variée</strong> composée de graines et d’aliments adaptés.
+                </p>
+                <p>
+                    Le hamster est peu sociable avec les humains et nécessite du calme et de la patience pour s’habituer à
+                    son nouvel environnement. La cage doit être <strong>spacieuse</strong>, au minimum 170x80x80, afin de lui offrir suffisamment d’espace pour explorer et se divertir.
+                </p>
+
+                <strong class="titre">L'habitat du hamster :</strong>
+                <ol>
+                    <li>Au minimum 170x80x80, bien aéré, entièrement fermé, sans fentes dangereuses et <span style="color:red;">pas de cages à barreaux</span>.</li>
+                    <li>Créer et trouver des supports pour chaque accessoire.</li>
+                    <li>Avant de mettre la litière, déterminer où placer chaque accessoire.</li>
+                    <li>Mettre les litières principales (35 cm minimum dans tout l'habitat) avec une règle. <strong>Ne pas faire de couche de foin !</strong></li>
+                    <li>Remplir le bac à sable (30x30 cm minimum) et placer les litières secondaires.</li>
+                    <li>Mettre quelques poignées de litières différentes dans des coins définis. <strong>Ne pas en mettre partout !</strong></li>
+                    <li>Ajouter de la mousse et du foin.</li>
+                    <li>Ajouter de nombreux épis variés.</li>
+                    <li>Protéger, sécuriser et aménager les étages.</li>
+                    <li>Positionner l'abreuvoir sur un étage à l'abri de la litière.</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE ANIMAUX À ADOPTER -->
+    <section class="animals-page">
+        <h2>Nos Hamsters à adopter</h2>
+        <h3>Nos rongeurs</h3>
+
+        <div class="animal-row">
+            <!-- CARD 1 -->
+            <div class="animal-card">
+                <div class="animal-images">
+                    <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 1')" class="big-img">
+                    <div class="small-images">
+                        <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 1')">
+                        <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 1')">
+                    </div>
+                </div>
+                <div class="animal-info">
+                    <h3>Hamster</h3>
+                    <p><strong>Âge :</strong> 6 mois</p>
+                    <p><strong>Sexe :</strong> Mâle</p>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="animal-card">
+                <div class="animal-images">
+                    <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 2')" class="big-img">
+                    <div class="small-images">
+                        <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 2')">
+                        <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 2')">
+                    </div>
+                </div>
+                <div class="animal-info">
+                    <h3>Hamster</h3>
+                    <p><strong>Âge :</strong> 1 an</p>
+                    <p><strong>Sexe :</strong> Femelle</p>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="animal-card">
+                <div class="animal-images">
+                    <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 3')" class="big-img">
+                    <div class="small-images">
+                        <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 3')">
+                        <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 3')">
+                    </div>
+                </div>
+                <div class="animal-info">
+                    <h3>Hamster</h3>
+                    <p><strong>Âge :</strong> 6 mois</p>
+                    <p><strong>Sexe :</strong> Mâle</p>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="animal-card">
+                <div class="animal-images">
+                    <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 4')" class="big-img">
+                    <div class="small-images">
+                        <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 4')">
+                        <img src="./asset/image/Hamsters.png" onclick="openModal('Hamster 4')">
+                    </div>
+                </div>
+                <div class="animal-info">
+                    <h3>Hamster</h3>
+                    <p><strong>Âge :</strong> 1 an</p>
+                    <p><strong>Sexe :</strong> Femelle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL DESCRIPTION -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">✖</span>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Refuge Vert Espoir</p>
+    </footer>
+    <script src="./asset/javascripts/scripts.js"></script>
+</body>
+
+</html>

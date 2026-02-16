@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./asset/css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Refuge Animaux</title>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h1 class="logo">Template de refuge pour animaux</h1>
+  <button class="burger" id="burger">☰</button>
+  
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+    <!-- Sous-menu Adoption -->
+    <li class="dropdown">
+        <a href="#">Adoption ▼</a>
+        <ul class="dropdown-menu">
+            <li><a href="./chiens.html">Chiens</a></li>
+            <li><a href="./chat.html">Chats</a></li>
+            <li><a href="./hamster.html">Hamsters</a></li>
+        </ul>
+    </li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><button class="don-btn">Faire un don</button></li>
+  </ul>
+</nav>
+
+<!-- BANNIÈRE CONTACT -->
+<section class="contact-banner">
+    <div class="banner-content">
+        <h2>Contactez-nous</h2>
+        <p>Vous avez des questions ou souhaitez adopter un animal ? Remplissez le formulaire ci-dessous et nous vous répondrons rapidement.</p>
+    </div>
+</section>
+
+<!-- FORMULAIRE CONTACT -->
+<section class="contact-form-section">
+    <div class="form-container">
+        <form action="#" method="post" class="contact-form">
+            <label for="name">Nom :</label>
+            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" placeholder="Votre email" required>
+
+            <label for="subject">Sujet :</label>
+            <input type="text" id="subject" name="subject" placeholder="Sujet du message" required>
+
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+
+            <button type="submit" class="don-btn">Envoyer</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+  <p>© 2026 Template de refuge pour animaux – Tous droits réservés</p>
+</footer>
+</body>
+</html>

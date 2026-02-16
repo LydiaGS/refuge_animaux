@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refuge - Chiens</title>
+    <link rel="stylesheet" href="./asset/css/style.css">
+    <link rel="stylesheet" href="./asset/css/ficheinfos.css">
+</head>
+
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h1 class="logo">Template de refuge pour animaux</h1>
+  <button class="burger" id="burger">☰</button>
+  
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+      <!-- Sous-menu Fiche Infos -->
+            <li class="dropdown">
+                <a href="#">Adoption ▼</a>
+                <ul class="dropdown-menu">
+                    <li><a href="./chiens.html">Chiens</a></li>
+                    <li><a href="./chat.html">Chats</a></li>
+                    <li><a href="./hasmter.html">Hamsters</a></li>
+                </ul>
+            </li>
+   
+    <li><a href="contact.html">Contact</a></li>
+    <li><button class="don-btn">Faire un don</button></li>
+  </ul>
+</nav>
+
+    <!-- INFORMATIONS CHIENS -->
+    <section class="cards">
+        <h2 id="Chiens">Les Chiens</h2>
+        <div class="infos_animaux">
+            <div class="image">
+                <img src="./asset/image/chiens.png" alt="Chien">
+            </div>
+            <div class="description">
+                <strong class="titre">Infos générales :</strong>
+                <p>
+                    Le chien est un animal affectueux et sociable. Il aime la compagnie humaine, les promenades régulières et les moments de jeu.
+                </p>
+                <p>
+                    Son habitat doit comporter un <strong>couchage confortable</strong>, de la <strong>nourriture variée et équilibrée</strong>, de l’eau fraîche à disposition, ainsi que des <strong>jouets</strong> pour stimuler son intelligence et son bien-être.
+                </p>
+                <p>
+                    Le chien peut être très attaché à ses adoptants et apprécie les câlins ainsi que les activités à l’extérieur.  
+                    Il nécessite <strong>de l’attention, de la patience et une socialisation progressive</strong> lorsqu’il découvre son nouveau foyer.
+                </p>
+                <p>
+                    Son espace de vie doit être adapté à sa taille et à son énergie, avec suffisamment d’espace pour courir et se dépenser quotidiennement.
+                </p>
+
+                <strong class="titre">L'habitat du chien :</strong>
+                <ol>
+                    <li>Un espace adapté à sa taille et à son énergie, bien ventilé, sécurisé et <span style="color:red;">sans obstacles dangereux</span>.</li>
+                    <li>Prévoir un <strong>couchage confortable</strong> pour se reposer.</li>
+                    <li>Placer la nourriture et l’eau dans des endroits accessibles et stables.</li>
+                    <li>Prévoir des <strong>jouets et accessoires</strong> pour stimuler l’activité physique et mentale.</li>
+                    <li>Créer un espace de promenade ou de jeu sécurisé, selon la taille et la race du chien.</li>
+                    <li>Maintenir l’espace propre et hygiénique pour prévenir les maladies.</li>
+                    <li>Ajouter des zones d’ombre et de repos si le chien est à l’extérieur.</li>
+                    <li>Vérifier régulièrement l’état des jouets et accessoires pour éviter tout danger.</li>
+                    <li>Séparer les zones de repos et d’activité pour plus de confort.</li>
+                    <li>Prévoir un espace pour l’abri ou la niche à l’intérieur ou à l’extérieur, à l’abri du froid et des intempéries.</li>
+                </ol>
+                <p>Et voilà le résultat !</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE ANIMAUX À ADOPTER -->
+    <section class="animals-page">
+        <h2>Nos chiens à adopter</h2>
+        <div class="animal-row">
+            <!-- CARD 1 -->
+            <div class="animal-card">
+                <div class="animal-images">
+                    <img src="./asset/image/chiens.png" onclick="openModal('Chien 1')" class="big-img">
+                    <div class="small-images">
+                        <img src="./asset/image/chiens.png" onclick="openModal('Chien 1')">
+                        <img src="./asset/image/chiens.png" onclick="openModal('Chien 1')">
+                    </div>
+                </div>
+                <div class="animal-info">
+                    <h3>Chien</h3>
+                    <p><strong>Âge :</strong> 3 ans</p>
+                    <p><strong>Sexe :</strong> Mâle</p>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="animal-card">
+                <div class="animal-images">
+                    <img src="./asset/image/chiens.png" onclick="openModal('Chien 2')" class="big-img">
+                    <div class="small-images">
+                        <img src="./asset/image/chiens.png" onclick="openModal('Chien 2')">
+                        <img src="./asset/image/chiens.png" onclick="openModal('Chien 2')">
+                    </div>
+                </div>
+                <div class="animal-info">
+                    <h3>Chien</h3>
+                    <p><strong>Âge :</strong> 2 ans</p>
+                    <p><strong>Sexe :</strong> Femelle</p>
+                </div>
+            </div>
+               <!-- CARD 3 -->
+            <div class="animal-card">
+                <div class="animal-images">
+                    <img src="./asset/image/chiens.png" onclick="openModal('Chien 3')" class="big-img">
+                    <div class="small-images">
+                        <img src="./asset/image/chiens.png" onclick="openModal('Chien 3')">
+                        <img src="./asset/image/chiens.png" onclick="openModal('Chien 3')">
+                    </div>
+                </div>
+                <div class="animal-info">
+                    <h3>Chien</h3>
+                    <p><strong>Âge :</strong> 2 ans</p>
+                    <p><strong>Sexe :</strong> Femelle</p>
+                </div>
+            </div>
+               <!-- CARD 4 -->
+            <div class="animal-card">
+                <div class="animal-images">
+                    <img src="./asset/image/chiens.png" onclick="openModal('Chien 4')" class="big-img">
+                    <div class="small-images">
+                        <img src="./asset/image/chiens.png" onclick="openModal('Chien 4')">
+                        <img src="./asset/image/chiens.png" onclick="openModal('Chien 4')">
+                    </div>
+                </div>
+                <div class="animal-info">
+                    <h3>Chien</h3>
+                    <p><strong>Âge :</strong> 2 ans</p>
+                    <p><strong>Sexe :</strong> Femelle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Refuge Vert Espoir</p>
+    </footer>
+    <script src="./asset/javascripts/scripts.js"></script>
+</body>
+
+</html>
